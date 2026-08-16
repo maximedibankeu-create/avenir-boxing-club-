@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nos Boxeurs</title>
+    <style>
+        body {background:#000000; color:#FFFFFF; text-align:center; padding:20px; font-family: Arial;}
+        h1 {color:#FFD700;}
+        .boxeur {
+            background:#CC0000;
+            margin:15px;
+            padding:15px;
+            border-radius:10px;
+            border:2px solid #FFD700;
+        }
+        a {color:#FFD700; font-weight:bold; font-size:18px;}
+    </style>
+</head>
+<body>
+    <h1>NOS CHAMPIONS</h1>
+    
+    <div class="boxeur">
+        <h2>Bella serge walter</h2>
+        <p>Catégorie : Mi-Lourd</p>
+        <p>Spécialité : Crochet Gauche</p>
+    </div>
+
+    <div class="boxeur">
+        <h2>COACH ngaha joseph</h2>
+        <p>Ancien Champion Régional</p>
+        <p>10 ans d'expérience</p>
+    </div>
+
+    <div class="boxeur">
+        <h2>Avenir Boxing club dla3e</h2>
+        <p>12 Boxeurs motivés</p>
+        <p>Objectif : Gala du 22 Août</p>
+    </div>
+
+    <br>
+    <a href="index.html">← RETOUR ACCUEIL</a>
+    <footer style="background:#CC0000; padding:20px; margin-top:30px; border-top:3px solid #FFD700;">
+    <p><b>AVENIR BOXING CLUB</b></p>
+    <p>Douala 3e | Entraînements : Lundi-Mercredi-Vendredi 16H-19H</p>
+    <p>WhatsApp : +23 7 698879517 </p>
+    <p style="color:#FFD700;">© 2026 - Né pour gagner</p>
+</footer>
+</body>
+</html>

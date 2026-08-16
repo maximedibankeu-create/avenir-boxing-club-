@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Avenir Boxing Club</title>
+ <img src="boxe.jpg" style="width:100%; border-radius:15px; border:3px solid #FFD700; margin-top:15px;">
+    <h2>AVENIR BOXING CLUB</h2>
+</div>
+<style>
+<footer style="background:#CC0000; padding:20px; margin-top:30px; border-top:3px solid #FFD700;">
+    <p><b>AVENIR BOXING CLUB</b></p>
+    <p>Douala 3e | Entraînements : Lundi-Mercredi-Vendredi 16H-19H</p>
+    <p>WhatsApp : +23 7 698879517 </p>
+    <p style="color:#FFD700;">© 2026 - Né pour gagner</p>
+</footer>
+    body {
+        background-color: #000;
+        color: #FFFFFF;
+        text-align: center;
+        font-family: Arial;
+        padding: 20px;
+    }
+    h1 { 
+        color: #FFD700;
+        font-size: 32px;
+        animation: clignote 1.5s infinite; /* LE CLIGNOTEMENT */
+    }
+    .box {
+        background-color: #CC0000;
+        padding: 20px;
+        border-radius: 15px;
+        margin: 20px;
+        border: 2px solid #FFD700;
+    }
+    a { 
+        color: #FFD700; 
+        font-weight: bold; 
+        text-decoration: none;
+        font-size: 18px;
+    }
+    button {
+        background-color: #FFD700;
+        color: #000000;
+        padding: 15px 30px;
+        border: none;
+        border-radius: 10px;
+        font-size: 18px;
+        font-weight: bold;
+        margin-top: 20px;
+    
+    <a href="https://wa.me/2376XXXXXXXX" style="background:#FFD700; color:#000; padding:15px 30px; border-radius:10px; font-weight:bold; text-decoration:none; display:inline-block;">
+    NOUS REJOINDRE SUR WHATSAPP
+</a>
+    
+    /* L'ANIMATION DU CLIGNOTEMENT */
+    @keyframes clignote {
+        0% { text-shadow: 0 0 10px #FFD700; }
+        50% { text-shadow: 0 0 30px #FFD700; }
+        100% { text-shadow: 0 0 10px #FFD700; }
+    }
+</style>
+</head>
+
+<body>
+    <h1>AVENIR BOXING CLUB</h1>
+    <marquee style="color:#CC0000; font-weight:bold; font-size:18px;">
+    🔥 PROCHAIN GALA : 22 AOÛT 2026 | INSCRIPTIONS OUVERTES | AVENIR BOXING CLUB 🔥
+</marquee>
+    <p>Douala 3e - Santé - Fidélité - Force</p>
+    
+    <div class="box">
+        <h2>PROCHAIN GALA</h2>
+        <p>22 Août 2026</p>
+        <p>Lieu :nyalla rail</p>
+    </div>
+
+    <a href="boxeur.html">VOIR NOS BOXEURS</a>
+    <a href="https://wa.me/237698879517" style="display:block; margin-top:15px; color:#25D366; font-size:18px;">
+      
+    📱 Ecris-nous sur WhatsApp
+    <div class="box">
+    <h2>HORAIRES D'ENTRAINEMENT</h2>
+    <p>Lundi - Mercredi - Vendredi</p>
+    <p>16H - 19H</p>
+    <p>Lieu : nyalla rail</p>
+</div>
+    
+    <a href="galerie.html"><strong>Galerie photo</strong></a>
+    
+</a>
+
+  <img src="club.jpg" style="width:100%; border-radius:15px; border:3px solid #FFD700; margin-top:15px;">
+
+
+</body>
+</html>
